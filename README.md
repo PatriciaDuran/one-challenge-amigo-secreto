@@ -6,9 +6,8 @@
 Projeto realizado durante a fase de seleção do **Programa ONE (Oracle Next Education)**.
 
 O Challenge consistia em desenvolver uma aplicação web que permite ao usuário organizar sorteios de amigo secreto, adicionando participantes e obtendo os resultados de forma totalmente aleatória.  
-
----
-## 🚀 Funcionalidades
+<br>
+## 🛠️ Funcionalidades
 
 ### ✍️ Adicionar nomes
 O usuário insere o nome de um amigo no campo de texto e clica em "Adicionar" para incluir na lista
@@ -27,12 +26,19 @@ Ao clicar em "Sortear amigo", um nome é selecionado aleatoriamente e exibido na
 
 ### 🔄 Reiniciar
 Ao clicar em "Reiniciar", limpa a lista de amigos, o resultado do sorteio e o campo de input, permitindo começar novamente  
+<br>
 
----
 ## 💻 Tecnologias Utilizadas
 
 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+<br><br>
 
+
+## 🚀 Teste o Projeto
+
+Acesse e teste a aplicação através do link abaixo:  
+
+[Amigo Secreto - Challenge ONE](https://patriciaduran.github.io/one-challenge-amigo-secreto/)

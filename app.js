@@ -75,4 +75,5 @@ function reiniciar(){
     ulResultado.innerHTML = ""; 
     inputAmigo.value = "";
     listaAmigosAdicionados = [];
+    inputAmigo.focus();
 }
