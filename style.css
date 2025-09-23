@@ -75,7 +75,7 @@ body {
     display: flex;
     justify-content: center;
     width: 100%;
-    max-width: 600px;
+    max-width: 650px;
     margin-top: 20px;
 }
 
@@ -117,10 +117,19 @@ button {
     cursor: pointer;
 }
 
+    
 .button-add {
+    display: flex;
+    align-items: center;
+    width: 50%;
+    padding: 8px 35px;
     background-color: var(--color-primary);
     color: var(--color-white);
     border-radius: 0 25px 25px 0;
+}
+
+.button-add img {
+    margin-right: 35px;
 }
 
 .button-add:hover {
@@ -156,7 +165,7 @@ ul {
 }
 
 .button-draw img {
-    margin-right: 40px;
+    margin-right: 35px;
 }
 
 .button-draw:hover {
